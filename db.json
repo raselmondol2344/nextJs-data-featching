@@ -1,0 +1,151 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Digital Mouse",
+      "price": 800,
+      "category": "Electronics",
+      "image": "https://via.placeholder.com/150",
+      "inStock": true,
+      "description": "A smooth and responsive wireless mouse with ergonomic design, perfect for daily use and long working hours."
+    },
+    {
+      "id": 2,
+      "name": "Bluetooth Headphone",
+      "price": 1500,
+      "category": "Electronics",
+      "image": "https://via.placeholder.com/150",
+      "inStock": true,
+      "description": "High-quality Bluetooth headphones with clear sound, deep bass, and long battery life for music lovers."
+    },
+    {
+      "id": 3,
+      "name": "Smart Watch",
+      "price": 2500,
+      "category": "Gadgets",
+      "image": "https://via.placeholder.com/150",
+      "inStock": false,
+      "description": "A stylish smartwatch with fitness tracking, heart rate monitoring, and notification features."
+    },
+    {
+      "id": 4,
+      "name": "Laptop Backpack",
+      "price": 1200,
+      "category": "Accessories",
+      "image": "https://via.placeholder.com/150",
+      "inStock": true,
+      "description": "Durable and spacious laptop backpack with multiple compartments, ideal for students and professionals."
+    },
+    {
+      "id": 5,
+      "name": "Gaming Keyboard",
+      "price": 2000,
+      "category": "Electronics",
+      "image": "https://via.placeholder.com/150",
+      "inStock": true,
+      "description": "RGB gaming keyboard with mechanical keys, fast response time, and a comfortable typing experience."
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "price": 500,
+      "category": "Fiction",
+      "image": "https://via.placeholder.com/150",
+      "inStock": true,
+      "description": "A philosophical story about following your dreams and listening to your heart."
+    },
+    {
+      "id": 2,
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert Kiyosaki",
+      "price": 600,
+      "category": "Finance",
+      "image": "https://via.placeholder.com/150",
+      "inStock": true,
+      "description": "A guide to financial literacy and building wealth through smart decisions."
+    },
+    {
+      "id": 3,
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "price": 700,
+      "category": "Self-help",
+      "image": "https://via.placeholder.com/150",
+      "inStock": true,
+      "description": "Practical strategies for building good habits and breaking bad ones."
+    },
+    {
+      "id": 4,
+      "title": "Think and Grow Rich",
+      "author": "Napoleon Hill",
+      "price": 550,
+      "category": "Motivation",
+      "image": "https://via.placeholder.com/150",
+      "inStock": false,
+      "description": "Classic personal development book focused on success and wealth mindset."
+    },
+    {
+      "id": 5,
+      "title": "Harry Potter and the Sorcerer's Stone",
+      "author": "J.K. Rowling",
+      "price": 800,
+      "category": "Fantasy",
+      "image": "https://via.placeholder.com/150",
+      "inStock": true,
+      "description": "The magical journey of a young wizard discovering his true identity."
+    },
+    {
+      "id": 6,
+      "title": "The Power of Now",
+      "author": "Eckhart Tolle",
+      "price": 650,
+      "category": "Spiritual",
+      "image": "https://via.placeholder.com/150",
+      "inStock": true,
+      "description": "A guide to living in the present moment and achieving inner peace."
+    },
+    {
+      "id": 7,
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "price": 720,
+      "category": "Productivity",
+      "image": "https://via.placeholder.com/150",
+      "inStock": true,
+      "description": "How to focus without distraction and achieve high productivity."
+    },
+    {
+      "id": 8,
+      "title": "The Subtle Art of Not Giving a F*ck",
+      "author": "Mark Manson",
+      "price": 680,
+      "category": "Self-help",
+      "image": "https://via.placeholder.com/150",
+      "inStock": true,
+      "description": "A counterintuitive approach to living a good life by focusing on what truly matters."
+    },
+    {
+      "id": 9,
+      "title": "Ikigai",
+      "author": "Héctor García",
+      "price": 620,
+      "category": "Lifestyle",
+      "image": "https://via.placeholder.com/150",
+      "inStock": false,
+      "description": "Exploring the Japanese concept of finding purpose and joy in life."
+    },
+    {
+      "id": 10,
+      "title": "Start with Why",
+      "author": "Simon Sinek",
+      "price": 750,
+      "category": "Business",
+      "image": "https://via.placeholder.com/150",
+      "inStock": true,
+      "description": "How great leaders inspire action by focusing on the 'why' behind their work."
+    }
+  ]
+}
